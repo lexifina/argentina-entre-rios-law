@@ -1,0 +1,21 @@
+{
+ "corpus": "ar/entre-rios/acts",
+ "path": "argentina/entre-rios/acts",
+ "acts": 58,
+ "future_branch": "futuro",
+ "publisher": "Honorable Cámara de Senadores de la Provincia de Entre Ríos",
+ "name": "Entre Ríos",
+ "code": "AR-E",
+ "language": "es",
+ "coverage": "58 acts, 58 dated versions from 2008-11-01 to 2026-11-04; current text only, as the publisher gave it",
+ "history": "current-only",
+ "history_from": "2008-11-01",
+ "record_to": "2026-11-05",
+ "checked_on": "2026-11-05",
+ "record_note": "Publisher: Honorable Cámara de Senadores de la Provincia de Entre Ríos.",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
