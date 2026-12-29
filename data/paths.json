@@ -1,0 +1,98 @@
+{
+"layout": "<kind>/<year>/<number>",
+"since": "2026-12-29",
+"note": "Act folders before the layout move were named by the act id (slug); paths maps each id to its folder. \"place\" gives a new act its folder; an act no rule places is held.",
+"paths": {
+"constitucion": "constitution/constitucion",
+"ley-11229": "ley/2025/11229",
+"ley-11230": "ley/2025/11230",
+"ley-11231": "ley/2025/11231",
+"ley-11233": "ley/2025/11233",
+"ley-11237": "ley/2026/11237",
+"ley-11238": "ley/2026/11238",
+"ley-11241": "ley/2026/11241",
+"ley-11242": "ley/2026/11242",
+"ley-11245": "ley/2026/11245",
+"ley-11249": "ley/2026/11249",
+"ley-11252": "ley/2026/11252",
+"ley-11253": "ley/2026/11253",
+"ley-11254": "ley/2026/11254",
+"ley-11255": "ley/2026/11255",
+"ley-11256": "ley/2026/11256",
+"ley-11257": "ley/2026/11257",
+"ley-11258": "ley/2026/11258",
+"ley-11259": "ley/2026/11259",
+"ley-11260": "ley/2026/11260",
+"ley-11261": "ley/2026/11261",
+"ley-11262": "ley/2026/11262",
+"ley-11263": "ley/2026/11263",
+"ley-11264": "ley/2026/11264",
+"ley-11265": "ley/2026/11265",
+"ley-11266": "ley/2026/11266",
+"ley-11267": "ley/2026/11267",
+"ley-11268": "ley/2026/11268",
+"ley-11269": "ley/2026/11269",
+"ley-11270": "ley/2026/11270",
+"ley-11271": "ley/2026/11271",
+"ley-11273": "ley/2026/11273",
+"ley-11274": "ley/2026/11274",
+"ley-11276": "ley/2026/11276",
+"ley-11277": "ley/2026/11277",
+"ley-11278": "ley/2026/11278",
+"ley-11281": "ley/2026/11281",
+"ley-11282": "ley/2026/11282",
+"ley-11283": "ley/2026/11283",
+"ley-11284": "ley/2026/11284",
+"ley-11285": "ley/2026/11285",
+"ley-11286": "ley/2026/11286",
+"ley-11287": "ley/2026/11287",
+"ley-11310": "ley/2026/11310",
+"ley-11311": "ley/2026/11311",
+"ley-11312": "ley/2026/11312",
+"ley-11315": "ley/2026/11315",
+"ley-11317": "ley/2026/11317",
+"ley-11318": "ley/2026/11318",
+"ley-11319": "ley/2026/11319",
+"ley-11321": "ley/2026/11321",
+"ley-11322": "ley/2026/11322",
+"ley-11323": "ley/2026/11323",
+"ley-11324": "ley/2026/11324",
+"ley-11325": "ley/2026/11325",
+"ley-11326": "ley/2026/11326",
+"ley-11327": "ley/2026/11327",
+"ley-11328": "ley/2026/11328"
+},
+"place": [
+[
+"(ordenanza|decreto|resolucion|decreto-ley)-(\\d[0-9a-z]*)-(1[6-9]\\d\\d|20[0-2]\\d)",
+"\\1/\\3/\\2"
+],
+[
+"(ordenanza|decreto|resolucion|decreto-ley)-(\\d[0-9a-z]*)-(1[6-9]\\d\\d|20[0-2]\\d)-(.+)",
+"\\1/\\3/\\2-\\4"
+],
+{
+"id": "(ordenanza|ley|decreto|decreto-ley)-([0-9a-z-]+)",
+"trailers": {
+"Published": "(?P<year>\\d{4})-.*"
+},
+"to": "\\1/\\g<year>/\\2"
+},
+{
+"id": "(ordenanza|ley|decreto|decreto-ley)-([0-9a-z-]+)",
+"trailers": {
+"In-force": "(?P<year>\\d{4})-.*"
+},
+"to": "\\1/\\g<year>/\\2"
+},
+[
+"(constitu\\w*|konstitu\\w*|verfassung|grundgesetz|lei-organica|ustava|ustav)(-.*)?",
+"constitution/\\g<0>"
+],
+[
+"(cod|kodeks|kodeksi|kodik|kod|codice|code|kodex)[a-z]*-.+",
+"code/\\g<0>"
+]
+],
+"unplaced": "hold"
+}
